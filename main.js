@@ -186,8 +186,3 @@ overlay.addEventListener("click", (event) => {
   youWon.classList.add("hidden");
   overlay.classList.add("hidden");
 });
-
-//game youWIN Ako sve uspjesno klikne
-// overlay da se doda
-//kad se klikne na overlay da se zavtvor modal i restartuje igrica
-//css da se sredi--uradio
